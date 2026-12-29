@@ -1,0 +1,21 @@
+KEDI242 - KURULUM VE CALISTIRMA
+================================
+1) XAMPP Control Panel'i acin, MySQL satirinda "Start" a basin.
+   (Veritabani ve tablolari program ilk acilista kendisi olusturur.
+    Elle kurmak isterseniz phpMyAdmin > SQL sekmesine Veritabani/kedi242.sql dosyasini yapistirin.)
+2) Kedi242.csproj dosyasini Visual Studio ile acin, F5'e basin. (Ilk seferde MySqlConnector paketi iner.)
+3) Giris: kullanici "Humeyra Albayrak", sifre 1234.
+   MySQL sifresi/portu farkliysa baglanti.txt dosyasini duzenleyin.
+
+KATMANLAR (Form -> Validator -> Service -> Repository -> Model)
+  Models/        Hasta, Sahip, Randevu, Muayene, Asi, StokUrunu, Kullanici siniflari
+  Repositories/  MySQL ile konusan tek katman (SELECT/INSERT/UPDATE/DELETE)
+  Validators/    Girdinin bicimini denetler (bos mu, saat/cip formati, sayi araligi)
+  Services/      Is kurallari (cip tekrari, randevu cakismasi) + Validator + Repository'yi cagirir
+  Forms/         Ekranlar; sadece Service katmanini cagirir
+  Data/          Baglanti ayari ve veritabani kurulumu
+
+EXE HALINE GETIRMEK
+  Visual Studio > Derle > Kedi242'yi Yayimla (veya Cozum Gezgini'nde projeye sag tik > Yayimla).
+  Cikan klasordeki Kedi242.exe cift tiklayinca acilir. Kodu gostermek icin proje Visual Studio'da acik kalir.
+  (Bilgisayarda MySQL/XAMPP calisiyor olmali.)

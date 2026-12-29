@@ -1,0 +1,6 @@
+# MySQL baglanti ayarlari (XAMPP varsayilani). Degistirirseniz programi yeniden baslatin.
+sunucu=localhost
+port=3306
+kullanici=root
+sifre=
+veritabani=kedi242
